@@ -1,0 +1,14 @@
+Definition:
+The <audio> tag is used to embed sound content such as music, podcasts, or alert into a webpage.
+It can include controls to play, or adjust volume.
+
+Key Attributes:
+
+* src - path to the audio file.
+* controls - adds play/pause/volumeUI.
+* autoplay - Starts playing automatically.
+* loop - Repeats the audio.
+* muted - Starts the audio muted.
+
+Supported format:
+* .mp3, .ogg, .wav

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+    <style>
+        .box {
+           width: 300px;
+           height: 100px;
+           padding: 10px;
+           margin-bottom: 20px;
+           border: 2px solid black;
+           background-color: #f9f9f9f9; 
+        }
+
+        .visible {
+            overflow: visible;
+        }
+
+        .hidden {
+            overflow: hidden;
+        }
+
+        .scroll {
+            overflow: scroll;
+        }
+
+        .auto {
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Overflow Example</h1>
+
+    <div class="box visible">
+      <strong>Visible:</strong> This is some long content that will overflow the box. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cum recusandae minima fugiat voluptatum doloribus, ipsum ratione, nesciunt dolorem eos ducimus nobis at, eaque incidunt aut! Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum porro repellendus debitis assumenda unde voluptatum ipsum voluptas nemo ratione fugiat officia animi tempora perferendis accusamus ipsam enim 
+
+    </div>
+
+    <div class="box hidden">
+        <strong>Hidden:</strong> This is some long content that will overflow the box. The extra content will not be visible. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus dignissimos culpa, consequatur magni asperiores repellendus facilis eaque quas saepe voluptatibus veniam sint facere, dolores beatae similique dolor quae. Ea iste officia est doloremque dolor? Unde illum ut enim sint inventore soluta deleniti sit accusamus eveniet. Perspiciatis nobis eos iure cupiditate.
+
+    </div>
+
+    <div class="box scroll">
+        <strong>Scroll:</strong>This is some long content that will overflow the box.
+        You will see scrollbars appear even if they'renot needed. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est quibusdam velit, necessitatibus sapiente, aliquam fugit suscipit alias iure magnam repellendus eaque officia enim corporis incidunt pariatur voluptatum id deserunt numquam delectus quos! Sed, voluptate. Recusandae adipisci aperiam facilis consectetur voluptates. Nulla, est repudiandae. Nostrum voluptatum repellat quod inventore quasi fugit.
+    </div>
+
+    <div class="box auto">
+      <strong>Auto:</strong>This is some long content that will overflow the box.
+      scrollbar will appear only if necessary. Lorem ipsum dolor sit amet consectetur adipisicing elit. Et laborum quas voluptatem debitis dolorum dignissimos a minus dolor minima, sequi officia recusandae dolorem. Recusandae unde provident minus at tempore inventore aspernatur quasi ab doloribus nisi reprehenderit nemo laudantium delectus, id voluptas voluptatem quis quaerat pariatur ipsam. Obcaecati neque enim reprehenderit.
+    </div>
+    
+</body>
+</html>

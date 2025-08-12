@@ -1,0 +1,9 @@
+Definition:
+A favicon(short for favorite icon) is the small icon that appears in the Browser tab,
+bookmark, and browser history next to the site's title.
+
+
+File Types & Sizes:
+* Common Format:  .ico,  .png,  .svg
+* Recommended sizes: 16×16 or 32×32 px
+* File name often used: favicon.ico

@@ -1,0 +1,20 @@
+Definition:
+The display property defines how an element is displayed on the page - whether it
+behaves as a block, inline, flex container, grid, or is hidden entirely.
+
+
+COMMON DISPLAY VALUES:
+|vALUE|DESCRIPTION|
+|'block'|Fills full width, starts on new line (e.g., '<div>')|
+|'inline'|Fits content width, no line break (e.g., '<span>')|
+|'inline-block'|Like inline, but allows width/height|
+|'none'|Hides the element from the page complety|
+|'flex'|Converts element into a flex container|
+|'grid'|Converts element into a grid container|
+
+
+Block vs Inline Quick Demo:
+
+block: Break to new line, respects width/height
+
+inline: Flow within text, ignores width/height

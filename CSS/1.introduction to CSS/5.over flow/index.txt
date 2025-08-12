@@ -1,0 +1,11 @@
+Definition:
+The overflow property in CSS controls what happens when content inside 
+a container is too big to fit in its box.
+
+
+OVERFLOW:
+|value|Dwscription|
+|'visible'|(default) overflow is **not clipped**; conetent spills outside|
+|'hidden'|Content is clippedd, **invisible** if too long|
+|'scroll'|Adds **scrollbar** regardless of need|
+|'auto'|Adds **scrollbar** only when neededS|

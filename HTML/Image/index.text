@@ -1,0 +1,10 @@
+Definition:
+ The <img> tag is used in HTML to embed images into a wbebpage. It is  a self closing tag and does not require
+ a closing </img>.
+
+ Attributes:
+
+ * src - Source of the image (path or url)
+ * alt - Alternate text (shown if image failed to load)
+ * width - Width of the image (can be px or %)
+ * height - Height of the image

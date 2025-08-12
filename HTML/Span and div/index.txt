@@ -1,0 +1,12 @@
+Definition:
+<div>(division): A block-level container used to group larger
+section of HTML (like multiple paragraphs,heading, or images).
+
+<span>: An inline affect the content visually unless styled with CSS-
+they exist for grouping and structure.
+
+{ Property  } '<div>'            {"<span>"         }
+{---------  }  -------------     {---------        }
+{  Display  }  Block             {  Inline         }
+{Break line?}  Yes               {NO               }
+{Use case   }  Group element     {Style text inline}

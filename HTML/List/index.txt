@@ -1,0 +1,18 @@
+Definition:
+HTML provides three types of list to display information 
+in an organised format:
+
+Order list(<ol>)-Numbered
+
+unordered list (<ul>)- Bulleted
+
+Description list (<dl>) - Term/description pair
+
+{  Type          }   main tag    {  Item tag           }Appearance
+{-------------- -}---------------{-------------        }---------------- 
+{Ordered List    }   '<ol>'      {   '<li>'            }1,2,3.
+
+{unordered List  }   '<ul>'      {   '<li> '           }. . .
+
+{DEscription List}  '<dl>'       {'<dt>'(term)'        }Term + Explanation
+                                  <dd>'(description)

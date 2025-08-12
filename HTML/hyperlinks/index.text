@@ -1,0 +1,16 @@
+Definition:
+ A hyperlink is an element used to link one page to another.
+  Either within the same website or to external sites.
+  It is created using the <a> tag (anchor)
+
+
+  SYNTAX:
+  <a href="URL"> Link Text</a>
+
+  Types:
+
+  * External link - Opens another website.
+  * Internal link - Goes to another page in your website.
+  * Link to a section - Scrolls to a section with that id.
+  * Email link -  Open email app
+  * Phone link - Open dailer or phone.

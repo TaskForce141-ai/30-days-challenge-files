@@ -1,0 +1,25 @@
+Definition:
+A form in HTNL is ussed to collect input from the user.
+Data enteredd into form can be sent to a server for processsing
+(e.g. submitting alogin form or feedback).
+
+BASSIC STRUCTURE:
+<form action="submit.php" method="POST">
+    <-!-Input fields go here-->
+    </form>
+
+action: the URL or File where the data will be sent
+method: usually GET (visible in URL) or POST (more secure)    
+
+COMMON FORM ELEMENTS:
+
+|TAG/INPUT TYPE| PURPOSE|
+|'<input type="text">'                | Single line text input    |
+|'<inout type="email">'               |Email input with validation|
+|'<input type="password">'            | Password field            |
+|'<input type="radio">'               |Single choice(one of many) |
+|'<input type"check box">'            | Multiple selection        |
+|'<textarea>'                         |Multi-line text input      |
+|'<select>'+'<option>'                |Dropdown list              |
+|'<label>'                            | Describe each fold        |
+|'<button>' or '<input type="submit">'|Submit button              |

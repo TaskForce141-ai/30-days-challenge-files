@@ -1,0 +1,40 @@
+Definition:
+
+HTML (Hyper Text Markup Language) is the standard markuo language to create
+webpages.It tells the browser how to display content like text, image, videos, and links.
+
+
+* Use Cases:
+
+* Creating web pages and web apps.
+
+* Structuring content (headings, paragraphs, tables, etc.)
+
+* Embedding media (images, audio, video)
+  
+* Creating interactive forms
+
+* Linking to other pages and sites.
+
+
+HTML BASICS:
+
+* <html> - Root element of the document.
+* <head> - Meta information like tittle, stylesheets.
+* <body>- Visible content on the web page.
+* <h1> to <h6> - Headings (from most important to least)
+* <p> - Paragraphs.
+* <br> - Line break.
+* <strong> - Bold text (semantic)
+* <em> - Italic text (semantic)
+* <a> - Anchor (hyperlinks)
+* <img> - Image tag
+* <ul>, <ol>, <li> - LIsts
+* <div>, <span> - Container for grouping and styling.
+
+
+# SEMANTIC AND NON-SEMANTIC ELEMENT:
+
+* Semantic - Meaningful eg: <article>, <section>, <header>, <footer>, <strong>, <em> 
+
+* Non-semantic eg: <div>, <span>

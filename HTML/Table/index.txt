@@ -1,0 +1,16 @@
+Defination:
+A table in HTML is used to display data in rows and columns-
+just like in exel or Google Sheets.It is created using <table>tag along with supporting
+tags like <tr>,<td>,and <th>.
+
+CORE TABLE TAGS:
+| TAG               |PURPOSE                          |
+|-------------------|-------------------------------- |
+|'<table>'          |Star the table                   |
+|'<tr>'             |Table row                        |
+|'<td>'             |Table data cell                  |
+|'<th>'             |table header cell (bold+centered)|
+|'<thead>'          |Groups header rows               |
+|'<tbody>'          |Groups body rows                 | 
+|'<tfoot>'          |Groups footer rows               |
+|'colspan','rowspan'|Merge coloums or rows            |

@@ -1,0 +1,11 @@
+Definition:
+The <video> tag is used to embed videos directly into a HTML page.
+It supports playback controls,looping, and autoplay.
+
+Key Attributes:
+* src
+* controls
+* autoplay
+* loop
+* muted
+* poster - Shows an Image before the video stars (thumbnail)

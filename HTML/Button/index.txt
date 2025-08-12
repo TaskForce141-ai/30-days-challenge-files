@@ -1,0 +1,21 @@
+Definition:
+A Button in html is an interactive element used to trigger
+actions like form submission, navigation, or executing JavaScriot.
+It is created using the <button>tag or styled <input />
+elements.</button>
+
+Common Button Types:
+|       tag/ Attribute      |          Purpose                       |
+-------------------------------------------------------------------------
+|'<button>'                 |Most common tag for creating a button   |
+|'<input type="button">'    |Basic button without content flexibility|
+|'<input type="submit">'    |Used in form to submit data             |
+|'<inout type="reset">'     |Resets form value                       |
+
+
+Attributes of <button>
+type="button" - a regular button
+type="submit" - submits a form
+type="reset" - resets a fields
+disabled-disable a button
+onclick="..." - triggers JavaScript funtion

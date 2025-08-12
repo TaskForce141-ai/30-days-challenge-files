@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th,
+        td {
+            border:1px solid #555;
+            padding: 8px 12px;
+            text-align:  center;
+        }
+        th{
+            background-color: #f2f2f2;
+        }
+    </style>   
+
+</head>
+<body>
+    <h1>Student Mark Table</h1>
+
+    <table>
+        <thead>
+            <th>ROll No.</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Tomba Meetei</td>
+                <td>CSS</td>
+                <td>95</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Chaoba Meetei</td>
+                <td>JavaScript</td>
+                <td>92</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Thoibi Chanu</td>
+                <td>React.js</td>
+                <td>99</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2">Total Students: 3</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

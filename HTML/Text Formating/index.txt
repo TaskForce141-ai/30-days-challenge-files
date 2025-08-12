@@ -1,0 +1,40 @@
+Definition:
+
+Text formatting tags in HTML are usedd to style or emphasize text- suxh as makingit bold,
+italic, underlined or marked.Some tags also convey semantic meaning,
+ which iss important for accessbility and SEO.
+
+
+   Common Text Formating Tags:
+
+   * Tag              Purpose                  semantic
+
+   <b>              bold(visual only)             ✗  
+
+   <strong>         important text(bold)          ✓
+
+   <i>              italic(visual only)           ✗ 
+
+   <em>             Emphasized text(italic)       ✓ 
+
+   <u>              Underline text                ✗ 
+
+   <mark>           Highlighted text              ✓
+
+   <small>          Smaller text                  ✓
+
+   <del>            Deleted/strikethrough text    ✓
+
+   <ins>           Inserted/underlined text       ✓
+
+   <sub>           subscrioted text               ✓
+
+   <sup>           Superscript text               ✓
+
+
+   Semantic vs Non - Semantic:
+
+   Semantic tags tell the browser and screen readers the Purpose
+   of the text (e.g ,<strong>)
+
+   non-Semantic tags just change how it looks (e.g, <b>)
